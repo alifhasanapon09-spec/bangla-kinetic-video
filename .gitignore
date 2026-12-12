@@ -1,0 +1,7 @@
+node_modules/
+out/
+.venv*/
+.whisper-models/
+__pycache__/
+*.words.json
+.DS_Store
